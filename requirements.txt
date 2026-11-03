@@ -1,0 +1,8 @@
+langchain
+langgraph
+langchain-groq
+python-dotenv
+langchain-google-genai
+langchain-core 
+langchain-nvidia-ai-endpoints
+langchain-openai
