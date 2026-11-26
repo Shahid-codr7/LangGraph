@@ -6,3 +6,7 @@ langchain-google-genai
 langchain-core 
 langchain-nvidia-ai-endpoints
 langchain-openai
+langchain_community
+langchain_text_splitters
+langchain_huggingface
+sentence-transformers
